@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Set New Password - Easyshopping</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#137fec",
+              "background-light": "#f6f7f8",
+              "background-dark": "#101922",
+            },
+            fontFamily: {
+              "display": ["Inter", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative flex min-h-screen w-full flex-col items-center">
+<!-- TopAppBar -->
+<div class="flex items-center p-4 pb-2 justify-between w-full max-w-md">
+<div class="flex size-12 shrink-0 items-center justify-start text-white/90 dark:text-white/90">
+<span class="material-symbols-outlined cursor-pointer text-2xl">arrow_back</span>
+</div>
+<h2 class="text-slate-900 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center pr-12">Easyshopping</h2>
+</div>
+<main class="w-full max-w-md flex flex-col flex-1 px-4 py-8">
+<!-- HeadlineText -->
+<h1 class="text-slate-900 dark:text-white tracking-light text-[32px] font-bold leading-tight text-left pb-3">Set New Password</h1>
+<!-- BodyText -->
+<p class="text-slate-600 dark:text-slate-300 text-base font-normal leading-normal pb-6">Your new password must be different from previous ones.</p>
+<!-- New Password Field -->
+<div class="flex max-w-[480px] flex-col gap-4 pb-3">
+<label class="flex flex-col min-w-40 flex-1">
+<p class="text-slate-800 dark:text-white text-base font-medium leading-normal pb-2">New Password</p>
+<div class="flex w-full flex-1 items-stretch rounded-lg">
+<div class="text-slate-500 dark:text-slate-400 flex border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 items-center justify-center pl-[15px] rounded-l-lg border-r-0" data-icon="Lock">
+<span class="material-symbols-outlined">lock</span>
+</div>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden text-slate-900 dark:text-white focus:outline-0 focus:ring-0 border-y border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 focus:border-y-primary dark:focus:border-y-primary h-14 placeholder:text-slate-400 dark:placeholder:text-slate-500 px-2 text-base font-normal leading-normal" placeholder="Enter new password" type="password" value=""/>
+<div class="text-slate-500 dark:text-slate-400 flex border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 items-center justify-center pr-[15px] rounded-r-lg border-l-0 cursor-pointer" data-icon="Eye">
+<span class="material-symbols-outlined">visibility_off</span>
+</div>
+</div>
+</label>
+</div>
+<!-- Validation Message (Example) -->
+<p class="text-red-500 dark:text-red-400 text-sm font-normal pt-1 pl-1">Password must be at least 8 characters</p>
+<!-- Confirm New Password Field -->
+<div class="flex max-w-[480px] flex-col gap-4 py-3">
+<label class="flex flex-col min-w-40 flex-1">
+<p class="text-slate-800 dark:text-white text-base font-medium leading-normal pb-2">Confirm New Password</p>
+<div class="flex w-full flex-1 items-stretch rounded-lg">
+<div class="text-slate-500 dark:text-slate-400 flex border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 items-center justify-center pl-[15px] rounded-l-lg border-r-0" data-icon="Lock">
+<span class="material-symbols-outlined">lock</span>
+</div>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden text-slate-900 dark:text-white focus:outline-0 focus:ring-0 border-y border-red-500 dark:border-red-400 bg-white dark:bg-slate-800 focus:border-y-primary dark:focus:border-y-primary h-14 placeholder:text-slate-400 dark:placeholder:text-slate-500 px-2 text-base font-normal leading-normal" placeholder="Confirm new password" type="password" value=""/>
+<div class="text-slate-500 dark:text-slate-400 flex border border-red-500 dark:border-red-400 bg-white dark:bg-slate-800 items-center justify-center pr-[15px] rounded-r-lg border-l-0 cursor-pointer" data-icon="Eye">
+<span class="material-symbols-outlined">visibility_off</span>
+</div>
+</div>
+</label>
+</div>
+<!-- Validation Message (Example) -->
+<p class="text-red-500 dark:text-red-400 text-sm font-normal pt-1 pl-1">Passwords do not match</p>
+<div class="flex-grow"></div>
+<!-- Primary CTA Button -->
+<div class="py-4">
+<button class="flex w-full items-center justify-center rounded-lg bg-primary h-14 text-white text-base font-bold leading-normal transition-colors hover:bg-primary/90">
+                    Update Password
+                </button>
+</div>
+</main>
+</div>
+</body></html>

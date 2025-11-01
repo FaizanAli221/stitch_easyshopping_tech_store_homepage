@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Tech Store Products</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#4A90E2",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#121212",
+                        "surface-dark": "#1E1E1E",
+                        "text-secondary-dark": "#A9A9A9"
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style type="text/tailwindcss">
+        body {
+            @apply bg-background-light dark:bg-background-dark font-display;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark">
+<div class="relative flex min-h-screen w-full flex-col font-display text-white">
+<!-- Top App Bar -->
+<header class="sticky top-0 z-10 w-full bg-background-light dark:bg-background-dark/80 backdrop-blur-sm">
+<div class="flex items-center p-4">
+<div class="flex size-12 shrink-0 items-center justify-start">
+<span class="material-symbols-outlined text-white text-2xl">menu</span>
+</div>
+<h1 class="flex-1 text-center text-lg font-bold leading-tight tracking-[-0.015em] text-black dark:text-white">All Gadgets</h1>
+<div class="flex w-12 items-center justify-end">
+<button class="relative flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-10 w-10 bg-transparent text-black dark:text-white">
+<span class="material-symbols-outlined text-2xl">shopping_cart</span>
+<div class="absolute top-1 right-1 flex h-4 w-4 items-center justify-center rounded-full bg-primary text-[10px] font-bold text-white">2</div>
+</button>
+</div>
+</div>
+</header>
+<main class="flex-grow">
+<!-- Search Bar -->
+<div class="px-4 py-2">
+<label class="flex flex-col min-w-40 h-12 w-full">
+<div class="flex w-full flex-1 items-stretch rounded-xl h-full">
+<div class="text-text-secondary-dark flex border-none bg-surface-dark items-center justify-center pl-4 rounded-l-xl border-r-0">
+<span class="material-symbols-outlined text-2xl">search</span>
+</div>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-r-xl text-white focus:outline-0 focus:ring-0 border-none bg-surface-dark focus:border-none h-full placeholder:text-text-secondary-dark px-4 pl-2 text-base font-normal leading-normal" placeholder="Search for gadgets..." value=""/>
+</div>
+</label>
+</div>
+<!-- Chips / Filters -->
+<div class="flex gap-2 p-4 pt-2 overflow-x-auto">
+<button class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-surface-dark px-4">
+<span class="material-symbols-outlined text-white text-xl">tune</span>
+<p class="text-white text-sm font-medium leading-normal">Filters</p>
+</button>
+<button class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-surface-dark px-4">
+<span class="material-symbols-outlined text-white text-xl">swap_vert</span>
+<p class="text-white text-sm font-medium leading-normal">Popularity</p>
+</button>
+<button class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-primary px-4">
+<p class="text-white text-sm font-medium leading-normal">Headphones</p>
+</button>
+<button class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-surface-dark px-4">
+<p class="text-white text-sm font-medium leading-normal">Smartwatches</p>
+</button>
+<button class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-surface-dark px-4">
+<p class="text-white text-sm font-medium leading-normal">Chargers</p>
+</button>
+</div>
+<!-- Image Grid -->
+<div class="grid grid-cols-[repeat(auto-fit,minmax(158px,1fr))] gap-4 p-4">
+<div class="flex flex-col gap-2 rounded-xl bg-surface-dark overflow-hidden group">
+<div class="relative w-full aspect-square">
+<div class="w-full h-full bg-center bg-no-repeat bg-cover" data-alt="Aura Buds Pro wireless earbuds in their case" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBC7NxRztg3fUsg9ZtlHJs5XUliazzErtLiiyUxcpSrgsus37T9se2xsNGgCDON2QIgRm1MNu269fKfiFcnuqtNa9xxX8QFNrgDxSFblhzRh2VyiOVYxJxgepIbENGQKpyjbCt0eRutXNP9drieKgBnl1b4H8u1K66itN8viGgBYn376m3g_PqQUla0EljhNh2GOIPoS7tjh45J8vTg2tMMAYolYjKQSMkCF9QAYi_SgbrkNtSsJtQP9CdSYAQ5RQQURw0BPBdO8ept");'></div>
+<button class="absolute top-2 right-2 flex items-center justify-center h-8 w-8 rounded-full bg-black/30 backdrop-blur-sm">
+<span class="material-symbols-outlined text-white text-xl">favorite_border</span>
+</button>
+</div>
+<div class="p-3 pt-0 flex flex-col flex-grow">
+<p class="text-white text-base font-medium leading-normal">Aura Buds Pro</p>
+<p class="text-text-secondary-dark text-sm font-normal leading-normal">Active Noise Cancellation</p>
+<div class="flex justify-between items-center mt-2 flex-grow">
+<p class="text-white text-base font-bold leading-normal">₨ 8,999</p>
+<button class="flex items-center justify-center h-8 w-8 rounded-lg bg-primary shrink-0">
+<span class="material-symbols-outlined text-white text-xl">add_shopping_cart</span>
+</button>
+</div>
+</div>
+</div>
+<div class="flex flex-col gap-2 rounded-xl bg-surface-dark overflow-hidden group">
+<div class="relative w-full aspect-square">
+<div class="w-full h-full bg-center bg-no-repeat bg-cover" data-alt="A modern smartwatch showing a colorful watch face" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuC1Q2zuaQevmm3Gbg7zLUbfUFtnsxRREIZRFERDPziDu0mL6sNPHpUCC7uh3G8roz9w1sRGvrKwL2ttp2YjkwfxU3MpQIV4XpKhlP9GecHi2stRw_ZT6QqSYP8lqDJg_d3wVXtL083WRkdln0fIoYe8YzakvP7qMRprngIGlTkObAxVb_D7KkmGndts9-HH3Jk67K0o2_khUPE6VZZT0GjtyYA4BUbjxFvmlMWnK-kZG_1Hwl_8p2iuKOQ2rUEhndT4gj4-uZlfSKYo");'></div>
+<button class="absolute top-2 right-2 flex items-center justify-center h-8 w-8 rounded-full bg-black/30 backdrop-blur-sm">
+<span class="material-symbols-outlined text-white text-xl">favorite_border</span>
+</button>
+</div>
+<div class="p-3 pt-0 flex flex-col flex-grow">
+<p class="text-white text-base font-medium leading-normal">Smartwatch Series 8</p>
+<p class="text-text-secondary-dark text-sm font-normal leading-normal">GPS + Cellular</p>
+<div class="flex justify-between items-center mt-2 flex-grow">
+<p class="text-white text-base font-bold leading-normal">₨ 54,999</p>
+<button class="flex items-center justify-center h-8 w-8 rounded-lg bg-primary shrink-0">
+<span class="material-symbols-outlined text-white text-xl">add_shopping_cart</span>
+</button>
+</div>
+</div>
+</div>
+<div class="flex flex-col gap-2 rounded-xl bg-surface-dark overflow-hidden group">
+<div class="relative w-full aspect-square">
+<div class="w-full h-full bg-center bg-no-repeat bg-cover" data-alt="A compact GaN fast charger with two USB-C ports" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCaOyAaeGvrZcFc-4Zv-hAvEMgBBMtNtVE-_YbM7FpOa4DkVaR8P1-gceqwwM_tEdIXExM0dVCx8CzQYjN-wewWAdNZtCXIg4okGGzgOGDGCY-WnHqT1bkZ5wM3jt5n-gZUnw26rM-d6IJh9AAPuyAxlmKX9IBaFpGsdy6Qp-cRUcsYSXahrBjlIs0cZ4xODDaLD3sRpkxmFEawThD1722xR_pA347Iowt2FUBfmjfSgMLm1IYyHCHDSgSxGeUmiL1cfKEjrvx3zUtD");'></div>
+<button class="absolute top-2 right-2 flex items-center justify-center h-8 w-8 rounded-full bg-black/30 backdrop-blur-sm">
+<span class="material-symbols-outlined text-white text-xl">favorite</span>
+</button>
+</div>
+<div class="p-3 pt-0 flex flex-col flex-grow">
+<p class="text-white text-base font-medium leading-normal">GaN Fast Charger 65W</p>
+<p class="text-text-secondary-dark text-sm font-normal leading-normal">Dual USB-C Port</p>
+<div class="flex justify-between items-center mt-2 flex-grow">
+<p class="text-white text-base font-bold leading-normal">₨ 4,500</p>
+<button class="flex items-center justify-center h-8 w-8 rounded-lg bg-primary shrink-0">
+<span class="material-symbols-outlined text-white text-xl">add_shopping_cart</span>
+</button>
+</div>
+</div>
+</div>
+<div class="flex flex-col gap-2 rounded-xl bg-surface-dark overflow-hidden group">
+<div class="relative w-full aspect-square">
+<div class="w-full h-full bg-center bg-no-repeat bg-cover" data-alt="Sleek black over-ear Bluetooth headphones" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDZgMXdnBVhnSNkp19Y3xnkf0HXbyYeJ7VEHs-QNvEIj9Ycm_utqr4_qgGrTAGpHxSZMRZPGzRnzl_8BlAlQIsM0IFIjPeaUtUNkAr1R7cfBR0CQPDJ5cN9x8AmMDJar7xa_wBH4-7u4TgySHvz-Z018-oQHcKjvRW_ANQ_K_qchHMmp1fEPOq1v0uDnO1_0y4qms0Zs1Hw7ms3XtSxNfTj5DjVHn75zsnFmzeS-ZgQ1rS1-6E_dP5F8VfVzJx1iK-lO2-CayDzQsSL");'></div>
+<button class="absolute top-2 right-2 flex items-center justify-center h-8 w-8 rounded-full bg-black/30 backdrop-blur-sm">
+<span class="material-symbols-outlined text-white text-xl">favorite_border</span>
+</button>
+</div>
+<div class="p-3 pt-0 flex flex-col flex-grow">
+<p class="text-white text-base font-medium leading-normal">Echo Headphones</p>
+<p class="text-text-secondary-dark text-sm font-normal leading-normal">Over-Ear Bluetooth</p>
+<div class="flex justify-between items-center mt-2 flex-grow">
+<p class="text-white text-base font-bold leading-normal">₨ 12,000</p>
+<button class="flex items-center justify-center h-8 w-8 rounded-lg bg-primary shrink-0">
+<span class="material-symbols-outlined text-white text-xl">add_shopping_cart</span>
+</button>
+</div>
+</div>
+</div>
+<div class="flex flex-col gap-2 rounded-xl bg-surface-dark overflow-hidden group">
+<div class="relative w-full aspect-square">
+<div class="w-full h-full bg-center bg-no-repeat bg-cover" data-alt="A high-capacity 20000mAh power bank" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCHJ5qaluQaaTeGH7ultWIxuPfMg9s3uuHLk0CPpPM88S1GycRqvCfjGgqBgHYUV1WZkIYHR-31Dw8Jtq5zZ-RfB12935TWGAf37l3OU54fony36CsOaVvxqQD-Mc0oKv8AON9DelRXrPxtJ3EDsnh8AMcv_3iIYWfk7INoUvwyT2Bl3zFFwcmml3xZhUFRQjQoG8uAxpODc6BEg-c3u6ROzExIh1mI-b7QLi8C0suW75ZZOP0UcwhzYr-mnkAY9lDx7tLYrJaZhBkx");'></div>
+<button class="absolute top-2 right-2 flex items-center justify-center h-8 w-8 rounded-full bg-black/30 backdrop-blur-sm">
+<span class="material-symbols-outlined text-white text-xl">favorite_border</span>
+</button>
+</div>
+<div class="p-3 pt-0 flex flex-col flex-grow">
+<p class="text-white text-base font-medium leading-normal">Powerbank 20000mAh</p>
+<p class="text-text-secondary-dark text-sm font-normal leading-normal">PD Fast Charging</p>
+<div class="flex justify-between items-center mt-2 flex-grow">
+<p class="text-white text-base font-bold leading-normal">₨ 6,200</p>
+<button class="flex items-center justify-center h-8 w-8 rounded-lg bg-primary shrink-0">
+<span class="material-symbols-outlined text-white text-xl">add_shopping_cart</span>
+</button>
+</div>
+</div>
+</div>
+<div class="flex flex-col gap-2 rounded-xl bg-surface-dark overflow-hidden group">
+<div class="relative w-full aspect-square">
+<div class="w-full h-full bg-center bg-no-repeat bg-cover" data-alt="A round, white wireless charging pad" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBVyMzEOo_B_o8s11d9UP2UL6TMoim9-C7nc5_JHmZygQ8igb1A4karbtqIwxwM1QDHEwbLPdqWdHOTLTOy0dGfXh2uEN8lJ3k6TgUkZ41Gh2xfgeCvsxPrn47_NXGUk_j6736gdfkDtcr5WXSf004run8tJ8Q6KN4kJJpWbJnw01q9C9zp7yjUi4HnwKmvz5yxJw2WRZrN7SLBe9cJLtn6t73O9KMuA03WWrXpYEJ0VI0OwuuXnUrerRn8b3j-qDefqEDHcMdOiJvI");'></div>
+<button class="absolute top-2 right-2 flex items-center justify-center h-8 w-8 rounded-full bg-black/30 backdrop-blur-sm">
+<span class="material-symbols-outlined text-white text-xl">favorite_border</span>
+</button>
+</div>
+<div class="p-3 pt-0 flex flex-col flex-grow">
+<p class="text-white text-base font-medium leading-normal">Wireless Charging Pad</p>
+<p class="text-text-secondary-dark text-sm font-normal leading-normal">Qi-Certified 15W</p>
+<div class="flex justify-between items-center mt-2 flex-grow">
+<p class="text-white text-base font-bold leading-normal">₨ 3,500</p>
+<button class="flex items-center justify-center h-8 w-8 rounded-lg bg-primary shrink-0">
+<span class="material-symbols-outlined text-white text-xl">add_shopping_cart</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+</body></html>

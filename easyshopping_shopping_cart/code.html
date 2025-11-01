@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>My Cart</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#007BFF",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#121212",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .material-symbols-outlined {
+          font-variation-settings:
+          'FILL' 0,
+          'wght' 400,
+          'GRAD' 0,
+          'opsz' 24
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative flex min-h-screen w-full flex-col">
+<!-- Top App Bar -->
+<header class="sticky top-0 z-10 flex items-center justify-between border-b border-white/10 bg-background-light/[.8] px-4 py-3 backdrop-blur-sm dark:bg-background-dark/[.8]">
+<button class="flex size-10 items-center justify-center rounded-full text-zinc-700 dark:text-zinc-300">
+<span class="material-symbols-outlined text-2xl">arrow_back</span>
+</button>
+<h1 class="text-lg font-bold leading-tight tracking-tight text-zinc-900 dark:text-zinc-50">My Cart (3 items)</h1>
+<div class="size-10"></div> <!-- Spacer -->
+</header>
+<!-- Main Content -->
+<main class="flex-1 pb-40">
+<div class="flex flex-col gap-4 p-4">
+<!-- List Item 1 -->
+<div class="flex items-center gap-4 rounded-xl bg-zinc-100 p-4 dark:bg-zinc-900/50">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-lg size-20 shrink-0" data-alt="A pair of black wireless earbuds in their charging case" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBkjVvws4s97XVIud2il_w3cdOV3nkHJdRrGkwEOUXpLSLP6rk-nsEahbVIZNSZP2sTK6ElF5ZLuFTiEYwP4puopKA3bmQVuSB2fJiUES7ETLCzLD-uoBmA6pc_3cmf6trYlZ5YKaQNrxQokQUGdJk_IQt54pQkzq1tGrzdTOKmVuydU72LwzwehBnRLVnLtt00PJ2XYiaOpWP39X-B7j4mpMaylFIcfL17yKA_2wL-kiOPGBSIEdOmQ1R62Wur1e8tnRi0KD9oropm");'></div>
+<div class="flex-1">
+<p class="font-semibold text-zinc-900 dark:text-zinc-50">Aura Wireless Earbuds</p>
+<p class="text-sm text-zinc-600 dark:text-zinc-400">Color: Midnight Black</p>
+<p class="mt-1 font-medium text-zinc-900 dark:text-zinc-100">Rs. 8,999</p>
+</div>
+<div class="flex flex-col items-end gap-3">
+<button class="text-zinc-500 hover:text-red-500 dark:text-zinc-400">
+<span class="material-symbols-outlined text-xl">delete</span>
+</button>
+<div class="flex items-center gap-2 text-zinc-900 dark:text-zinc-50">
+<button class="flex size-7 items-center justify-center rounded-full bg-zinc-200 text-base font-medium leading-normal dark:bg-zinc-800">-</button>
+<span class="w-4 text-center text-base font-medium">1</span>
+<button class="flex size-7 items-center justify-center rounded-full bg-primary text-base font-medium leading-normal text-white">+</button>
+</div>
+</div>
+</div>
+<!-- List Item 2 -->
+<div class="flex items-center gap-4 rounded-xl bg-zinc-100 p-4 dark:bg-zinc-900/50">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-lg size-20 shrink-0" data-alt="A silver smartwatch with a white band displaying the time" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuB_yV5lHFlDvft_L7bJILJL0B5gFv5qO2Os4I-HQ8EsQFxU5cb9eB1z7cKTQio-SwiEzpnl1miIS2oyNFAFt9U6FzuAA8tc2frFKXWgUzhY-zUTQHVx9l5-Qg6XmqztKtPKxI4HuR48f-5JhxXqLSeYSdQAJshQ_KdukzjxkXtcrhOzRImKPYGs1rgqRgGeyhHvobKKt8IzgHU8oW5pWU-F4o0SoM1dSqokNq3d4aeoOof-_EElrAcGS7BSFbA1ihTl-f11hOdpidK-");'></div>
+<div class="flex-1">
+<p class="font-semibold text-zinc-900 dark:text-zinc-50">Galaxy Smartwatch 5</p>
+<p class="text-sm text-zinc-600 dark:text-zinc-400">Color: Silver</p>
+<p class="mt-1 font-medium text-zinc-900 dark:text-zinc-100">Rs. 24,500</p>
+</div>
+<div class="flex flex-col items-end gap-3">
+<button class="text-zinc-500 hover:text-red-500 dark:text-zinc-400">
+<span class="material-symbols-outlined text-xl">delete</span>
+</button>
+<div class="flex items-center gap-2 text-zinc-900 dark:text-zinc-50">
+<button class="flex size-7 items-center justify-center rounded-full bg-zinc-200 text-base font-medium leading-normal dark:bg-zinc-800">-</button>
+<span class="w-4 text-center text-base font-medium">1</span>
+<button class="flex size-7 items-center justify-center rounded-full bg-primary text-base font-medium leading-normal text-white">+</button>
+</div>
+</div>
+</div>
+<!-- List Item 3 -->
+<div class="flex items-center gap-4 rounded-xl bg-zinc-100 p-4 dark:bg-zinc-900/50">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-lg size-20 shrink-0" data-alt="A white 65W fast charging adapter against a plain background" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDmbvT-VOifGmBOrWGb1MGPsfr9v93NK6s5dvzsWFQzj71ADyEy3ybVm2fHPpUSThpRwq6sl1Tw2TDOyA89ussoePHMgnT3pgC_UqXCK_h9Yf-3LNkNx5qQIgX-vMdkPr38uzJdLZDpuzctBauI35zsx8V3WB_Tq5sncLjPwzAxbTOTYo00KBP4Auy2DlKziX0ZePDsCL6jUUrc8veqMvxGgtdIcGKlgL_PTjcA_yufJwqoD8hGWe42gQeKVWkUgpD3qc3bqMpoz2rT");'></div>
+<div class="flex-1">
+<p class="font-semibold text-zinc-900 dark:text-zinc-50">Rapid Charge 65W Adapter</p>
+<p class="text-sm text-zinc-600 dark:text-zinc-400">Color: White</p>
+<p class="mt-1 font-medium text-zinc-900 dark:text-zinc-100">Rs. 3,500</p>
+</div>
+<div class="flex flex-col items-end gap-3">
+<button class="text-zinc-500 hover:text-red-500 dark:text-zinc-400">
+<span class="material-symbols-outlined text-xl">delete</span>
+</button>
+<div class="flex items-center gap-2 text-zinc-900 dark:text-zinc-50">
+<button class="flex size-7 items-center justify-center rounded-full bg-zinc-200 text-base font-medium leading-normal dark:bg-zinc-800">-</button>
+<span class="w-4 text-center text-base font-medium">1</span>
+<button class="flex size-7 items-center justify-center rounded-full bg-primary text-base font-medium leading-normal text-white">+</button>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Fixed Summary Section -->
+<footer class="fixed bottom-0 left-0 right-0 w-full border-t border-white/10 bg-background-light/[.8] p-4 backdrop-blur-sm dark:bg-background-dark/[.8]">
+<div class="mx-auto max-w-4xl">
+<div class="flex items-center justify-between">
+<p class="text-base text-zinc-600 dark:text-zinc-400">Subtotal</p>
+<p class="text-xl font-bold text-zinc-900 dark:text-zinc-50">Rs. 36,999</p>
+</div>
+<button class="mt-4 w-full rounded-xl bg-primary py-4 text-base font-bold text-white transition-transform duration-200 ease-in-out hover:scale-[1.02] active:scale-[0.98]">
+                    Proceed to Checkout
+                </button>
+</div>
+</footer>
+</div>
+</body></html>

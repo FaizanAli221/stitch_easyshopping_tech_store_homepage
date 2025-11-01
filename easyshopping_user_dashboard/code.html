@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>My Account - Tech Store</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#137fec",
+              "background-light": "#f6f7f8",
+              "background-dark": "#101922",
+            },
+            fontFamily: {
+              "display": ["Inter", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            font-size: 24px;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col">
+<!-- Top App Bar -->
+<header class="flex items-center bg-background-light dark:bg-background-dark p-4 pb-2 justify-between sticky top-0 z-10 border-b border-white/10">
+<div class="flex size-12 shrink-0 items-center justify-start text-slate-800 dark:text-white">
+<span class="material-symbols-outlined">arrow_back</span>
+</div>
+<h1 class="text-slate-800 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center">My Account</h1>
+<div class="flex w-12 items-center justify-end">
+<button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 bg-transparent text-slate-800 dark:text-white gap-2 text-base font-bold leading-normal tracking-[0.015em] min-w-0 p-0">
+<span class="material-symbols-outlined">settings</span>
+</button>
+</div>
+</header>
+<main class="flex-grow p-4">
+<!-- Profile Header -->
+<section class="flex flex-col gap-4 @container mb-8">
+<div class="flex w-full flex-col gap-4 @[520px]:flex-row @[520px]:justify-between @[520px]:items-center">
+<div class="flex gap-4 items-center">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full h-24 w-24 shrink-0" data-alt="User's profile avatar, an abstract gradient of blue and purple" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAIOMuvKqsL6Vj18iHEgbdV_p-RoJGzPuD4RYyv8h6_5UTHejCM_kYtXqWoUZGblOm_T-qkXXUsFs9HBSnB9mGdOT5JJ-xU52B44lIzP5DVfhJmVa_blV0ltvrrDgaxR0gbbKLXNWpCoLLQneOhN2l6mK1BAjeW7fRp65zR2OA6f8Ol9v2IbtBLpDU5N0i-1yIZllw9W8wJlVEOrX4qyTbWEqbxN2F2WlLGASenBFGbAGdHwsGbwzzQKibr_KKbGo9KMC78mDZEjoj_");'></div>
+<div class="flex flex-col justify-center">
+<p class="text-slate-800 dark:text-white text-[22px] font-bold leading-tight tracking-[-0.015em]">Abdullah Khan</p>
+<p class="text-slate-500 dark:text-[#92adc9] text-base font-normal leading-normal">abdullah.khan@email.com</p>
+</div>
+</div>
+<button class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-slate-200 dark:bg-[#233648] text-slate-800 dark:text-white text-sm font-bold leading-normal tracking-[0.015em] w-full max-w-[480px] @[480px]:w-auto">
+<span class="truncate">Edit Profile</span>
+</button>
+</div>
+</section>
+<!-- Main Navigation List -->
+<section class="flex flex-col gap-2 mb-8">
+<!-- My Orders -->
+<a class="flex items-center gap-4 bg-background-light dark:bg-background-dark hover:bg-slate-200/50 dark:hover:bg-white/5 p-4 rounded-lg min-h-14 justify-between transition-colors duration-200" href="#">
+<div class="flex items-center gap-4">
+<div class="text-slate-800 dark:text-white flex items-center justify-center rounded-lg bg-slate-200 dark:bg-[#233648] shrink-0 size-10">
+<span class="material-symbols-outlined">package_2</span>
+</div>
+<p class="text-slate-800 dark:text-white text-base font-normal leading-normal flex-1 truncate">My Orders</p>
+</div>
+<div class="shrink-0 text-slate-500 dark:text-white">
+<span class="material-symbols-outlined">chevron_right</span>
+</div>
+</a>
+<!-- Track Order -->
+<a class="flex items-center gap-4 bg-background-light dark:bg-background-dark hover:bg-slate-200/50 dark:hover:bg-white/5 p-4 rounded-lg min-h-14 justify-between transition-colors duration-200" href="#">
+<div class="flex items-center gap-4">
+<div class="text-slate-800 dark:text-white flex items-center justify-center rounded-lg bg-slate-200 dark:bg-[#233648] shrink-0 size-10">
+<span class="material-symbols-outlined">pin_drop</span>
+</div>
+<p class="text-slate-800 dark:text-white text-base font-normal leading-normal flex-1 truncate">Track Order</p>
+</div>
+<div class="shrink-0">
+<div class="flex size-7 items-center justify-center"><div class="size-3 rounded-full bg-primary animate-pulse"></div></div>
+</div>
+</a>
+<!-- Shipping Addresses -->
+<a class="flex items-center gap-4 bg-background-light dark:bg-background-dark hover:bg-slate-200/50 dark:hover:bg-white/5 p-4 rounded-lg min-h-14 justify-between transition-colors duration-200" href="#">
+<div class="flex items-center gap-4">
+<div class="text-slate-800 dark:text-white flex items-center justify-center rounded-lg bg-slate-200 dark:bg-[#233648] shrink-0 size-10">
+<span class="material-symbols-outlined">home</span>
+</div>
+<p class="text-slate-800 dark:text-white text-base font-normal leading-normal flex-1 truncate">Shipping Addresses</p>
+</div>
+<div class="shrink-0 text-slate-500 dark:text-white">
+<span class="material-symbols-outlined">chevron_right</span>
+</div>
+</a>
+<!-- Payment Methods -->
+<a class="flex items-center gap-4 bg-background-light dark:bg-background-dark hover:bg-slate-200/50 dark:hover:bg-white/5 p-4 rounded-lg min-h-14 justify-between transition-colors duration-200" href="#">
+<div class="flex items-center gap-4">
+<div class="text-slate-800 dark:text-white flex items-center justify-center rounded-lg bg-slate-200 dark:bg-[#233648] shrink-0 size-10">
+<span class="material-symbols-outlined">credit_card</span>
+</div>
+<p class="text-slate-800 dark:text-white text-base font-normal leading-normal flex-1 truncate">Payment Methods</p>
+</div>
+<div class="shrink-0 text-slate-500 dark:text-white">
+<span class="material-symbols-outlined">chevron_right</span>
+</div>
+</a>
+<!-- Wishlist -->
+<a class="flex items-center gap-4 bg-background-light dark:bg-background-dark hover:bg-slate-200/50 dark:hover:bg-white/5 p-4 rounded-lg min-h-14 justify-between transition-colors duration-200" href="#">
+<div class="flex items-center gap-4">
+<div class="text-slate-800 dark:text-white flex items-center justify-center rounded-lg bg-slate-200 dark:bg-[#233648] shrink-0 size-10">
+<span class="material-symbols-outlined">favorite</span>
+</div>
+<p class="text-slate-800 dark:text-white text-base font-normal leading-normal flex-1 truncate">Wishlist</p>
+</div>
+<div class="shrink-0 text-slate-500 dark:text-white">
+<span class="material-symbols-outlined">chevron_right</span>
+</div>
+</a>
+</section>
+<!-- App Actions Section -->
+<section class="flex flex-col gap-2">
+<!-- Help & Support -->
+<a class="flex items-center gap-4 bg-background-light dark:bg-background-dark hover:bg-slate-200/50 dark:hover:bg-white/5 p-4 rounded-lg min-h-14 justify-between transition-colors duration-200" href="#">
+<div class="flex items-center gap-4">
+<div class="text-slate-800 dark:text-white flex items-center justify-center rounded-lg bg-slate-200 dark:bg-[#233648] shrink-0 size-10">
+<span class="material-symbols-outlined">help</span>
+</div>
+<p class="text-slate-800 dark:text-white text-base font-normal leading-normal flex-1 truncate">Help &amp; Support</p>
+</div>
+<div class="shrink-0 text-slate-500 dark:text-white">
+<span class="material-symbols-outlined">chevron_right</span>
+</div>
+</a>
+<!-- Logout -->
+<button class="flex w-full items-center gap-4 bg-background-light dark:bg-background-dark hover:bg-slate-200/50 dark:hover:bg-white/5 p-4 rounded-lg min-h-14 text-left transition-colors duration-200">
+<div class="flex items-center gap-4">
+<div class="text-red-500 flex items-center justify-center rounded-lg bg-red-500/20 shrink-0 size-10">
+<span class="material-symbols-outlined">logout</span>
+</div>
+<p class="text-red-500 text-base font-bold leading-normal flex-1 truncate">Logout</p>
+</div>
+</button>
+</section>
+</main>
+</div>
+</body></html>

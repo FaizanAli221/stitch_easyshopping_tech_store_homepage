@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Secure Checkout</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#007BFF",
+              "background-light": "#f6f7f8",
+              "background-dark": "#121212",
+              "surface-light": "#ffffff",
+              "surface-dark": "#1a1a1a",
+              "text-light": "#121212",
+              "text-dark": "#F5F5F5",
+              "text-muted-light": "#6b7280",
+              "text-muted-dark": "#888888",
+              "border-light": "#e5e7eb",
+              "border-dark": "#B0C4DE",
+              "error": "#ef4444"
+            },
+            fontFamily: {
+              "display": ["Inter", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.5rem", "lg": "0.75rem", "xl": "1rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            font-size: 24px;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="max-w-md mx-auto">
+<!-- Top App Bar -->
+<header class="flex items-center bg-surface-light dark:bg-surface-dark p-4 shadow-sm sticky top-0 z-10">
+<button class="text-text-light dark:text-text-dark">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<h1 class="text-text-light dark:text-text-dark text-lg font-bold leading-tight flex-1 text-center">Secure Checkout</h1>
+<div class="w-6"></div> <!-- Spacer -->
+</header>
+<main class="p-4 pb-32">
+<!-- Progress Indicator -->
+<div class="flex w-full flex-row items-center justify-center gap-2 py-5 text-sm font-medium">
+<span class="text-primary">Shipping</span>
+<span class="material-symbols-outlined text-text-muted-light dark:text-text-muted-dark text-base">chevron_right</span>
+<span class="text-text-muted-light dark:text-text-muted-dark">Payment</span>
+<span class="material-symbols-outlined text-text-muted-light dark:text-text-muted-dark text-base">chevron_right</span>
+<span class="text-text-muted-light dark:text-text-muted-dark">Confirm</span>
+</div>
+<!-- Order Summary Accordion -->
+<div class="bg-surface-light dark:bg-surface-dark rounded-lg">
+<details class="flex flex-col py-2 group px-4">
+<summary class="flex cursor-pointer items-center justify-between gap-6 py-2 list-none">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-text-light dark:text-text-dark">shopping_bag</span>
+<p class="text-text-light dark:text-text-dark text-sm font-medium leading-normal">Order Summary: 3 items</p>
+</div>
+<div class="flex items-center gap-2">
+<p class="text-text-light dark:text-text-dark text-sm font-semibold leading-normal">Rs. 25,000</p>
+<span class="material-symbols-outlined text-text-light dark:text-text-dark group-open:rotate-180 transition-transform">expand_more</span>
+</div>
+</summary>
+<div class="pt-4 space-y-4 border-t border-border-light dark:border-border-dark/20">
+<div class="flex items-center gap-4">
+<img class="w-16 h-16 rounded-md object-cover" data-alt="A modern smartwatch on a dark background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCUpYDoyeCWNe3-XsJAuuInAZ1N-pVpNwTgbHAXbTDG6KtWg0BySfZ6Y19HbPGKIOmTm-hs73wBO_R-LsKmxiC7GUSkqj769Q4WHhCqbijT-R5dug6QJgXyiSGBinBvHAClEG5Izxv7VnjRyIWpvu2jr-ExKrcCp4mHO2OfvY11i6lKtcEk8cfAzzT4eV_5Bg6YE6BRvHpnnxKShSsR4FAaGxFdq-kirU113QEj3B7Ot_jifysGo6MW-B3lMPJlmS3f6ue7NE2rGymz"/>
+<div class="flex-1">
+<p class="text-text-light dark:text-text-dark text-sm font-medium">AURA Smartwatch</p>
+<p class="text-text-muted-light dark:text-text-muted-dark text-xs">Qty: 1</p>
+</div>
+<p class="text-text-light dark:text-text-dark text-sm font-medium">Rs. 15,000</p>
+</div>
+<div class="flex items-center gap-4">
+<img class="w-16 h-16 rounded-md object-cover" data-alt="A pair of sleek wireless earbuds" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDtACoUoqHOcVwrkRhTzjriiLt1o-wy6AwcVkkKPU8UXpfBbiP5U6iMtDR1sMLmVMBlPtbrcnH-2HZE2K-pnGvorwwzXsyYBCxBgQ1WXOXlrpsaVtDm3IHwBvxxjunkecyPqy8kS3p8pLeuUDIcGbtpo_fnmbyU-tuZA2fiwZFK3o-LExn99pgWVqSDLTxuT4c1AEZ7zN3UkjWCu58UzVGPoM4AQ6H0nmWDb8eWsJiPNmb4h1btVa9vK_KXy8FM5CKJ5hUCW7xTNDq3"/>
+<div class="flex-1">
+<p class="text-text-light dark:text-text-dark text-sm font-medium">NOVA Earbuds</p>
+<p class="text-text-muted-light dark:text-text-muted-dark text-xs">Qty: 1</p>
+</div>
+<p class="text-text-light dark:text-text-dark text-sm font-medium">Rs. 8,000</p>
+</div>
+<div class="flex items-center gap-4">
+<img class="w-16 h-16 rounded-md object-cover" data-alt="A fast charging adapter" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCrffUcnoOiDISbhSWggXftj2PaqQ-zEOPTai1wK9yq2RxC7P_8kgk-bhohJFE-I0Sk361OYaVoB7zfTWmYvXbbzuSPYB8X5ENsUb36sD5iKRm11XwWKGzgOhCofMUTr8nWN0OFSrj5XTBqrUHwt3L85Y6JTD6_d4a5MQ3bHgQ7cTD3AZ3ynIm8iB0OsUG5uo3LkcLT7fkplkbzvOxZ5xc0ohzoc_keuo3Rs4wZ_tpF3RwWOQRXZSM31oPYCmXmiL5mswLA9HWfrqr9"/>
+<div class="flex-1">
+<p class="text-text-light dark:text-text-dark text-sm font-medium">QuickCharge Adapter</p>
+<p class="text-text-muted-light dark:text-text-muted-dark text-xs">Qty: 1</p>
+</div>
+<p class="text-text-light dark:text-text-dark text-sm font-medium">Rs. 2,000</p>
+</div>
+</div>
+</details>
+</div>
+<!-- Shipping Information Section -->
+<section class="mt-6">
+<h2 class="text-text-light dark:text-text-dark text-lg font-bold leading-tight tracking-[-0.015em] mb-4">Shipping Address</h2>
+<div class="space-y-4">
+<label class="flex flex-col">
+<span class="text-text-light dark:text-text-dark text-sm font-medium leading-normal pb-2">Full Name</span>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-text-light dark:text-text-dark focus:outline-0 focus:ring-2 focus:ring-primary border border-border-light dark:border-border-dark/20 bg-surface-light dark:bg-surface-dark/50 focus:border-primary h-12 placeholder:text-text-muted-light dark:placeholder:text-text-muted-dark px-3 text-base font-normal leading-normal" placeholder="Enter your full name" value="Ahmad Khan"/>
+</label>
+<label class="flex flex-col">
+<span class="text-text-light dark:text-text-dark text-sm font-medium leading-normal pb-2">Address</span>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-text-light dark:text-text-dark focus:outline-0 focus:ring-2 focus:ring-primary border border-border-light dark:border-border-dark/20 bg-surface-light dark:bg-surface-dark/50 focus:border-primary h-12 placeholder:text-text-muted-light dark:placeholder:text-text-muted-dark px-3 text-base font-normal leading-normal" placeholder="Street Address, House No." value=""/>
+</label>
+<div class="flex gap-4">
+<label class="flex flex-col flex-1">
+<span class="text-text-light dark:text-text-dark text-sm font-medium leading-normal pb-2">City</span>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-text-light dark:text-text-dark focus:outline-0 focus:ring-2 focus:ring-primary border border-border-light dark:border-border-dark/20 bg-surface-light dark:bg-surface-dark/50 focus:border-primary h-12 placeholder:text-text-muted-light dark:placeholder:text-text-muted-dark px-3 text-base font-normal leading-normal" placeholder="e.g. Lahore" value=""/>
+</label>
+<label class="flex flex-col flex-1">
+<span class="text-text-light dark:text-text-dark text-sm font-medium leading-normal pb-2">Phone Number</span>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-text-light dark:text-text-dark focus:outline-0 focus:ring-2 focus:ring-primary border border-border-light dark:border-border-dark/20 bg-surface-light dark:bg-surface-dark/50 focus:border-primary h-12 placeholder:text-text-muted-light dark:placeholder:text-text-muted-dark px-3 text-base font-normal leading-normal" placeholder="0300-1234567" value=""/>
+</label>
+</div>
+</div>
+</section>
+<!-- Delivery Method Section -->
+<section class="mt-8">
+<h2 class="text-text-light dark:text-text-dark text-lg font-bold leading-tight tracking-[-0.015em] mb-4">Delivery Method</h2>
+<div class="space-y-3">
+<label class="flex items-center p-4 rounded-lg border border-primary bg-primary/10 cursor-pointer">
+<input checked="" class="form-radio text-primary focus:ring-primary" name="delivery" type="radio"/>
+<div class="ml-4 flex-1">
+<p class="text-text-light dark:text-text-dark font-medium text-sm">Standard Delivery</p>
+<p class="text-text-muted-light dark:text-text-muted-dark text-xs">3-5 business days</p>
+</div>
+<span class="text-text-light dark:text-text-dark font-medium text-sm">Free</span>
+</label>
+<label class="flex items-center p-4 rounded-lg border border-border-light dark:border-border-dark/20 bg-surface-light dark:bg-surface-dark cursor-pointer">
+<input class="form-radio text-primary focus:ring-primary" name="delivery" type="radio"/>
+<div class="ml-4 flex-1">
+<p class="text-text-light dark:text-text-dark font-medium text-sm">Express Delivery</p>
+<p class="text-text-muted-light dark:text-text-muted-dark text-xs">1-2 business days</p>
+</div>
+<span class="text-text-light dark:text-text-dark font-medium text-sm">Rs. 500</span>
+</label>
+</div>
+</section>
+<!-- Payment Information Section -->
+<section class="mt-8">
+<h2 class="text-text-light dark:text-text-dark text-lg font-bold leading-tight tracking-[-0.015em] mb-4">Payment</h2>
+<div class="space-y-3 mb-4">
+<div class="flex items-center p-4 rounded-lg border border-primary bg-primary/10">
+<span class="material-symbols-outlined text-primary">credit_card</span>
+<p class="ml-4 flex-1 text-text-light dark:text-text-dark font-medium text-sm">Credit / Debit Card</p>
+</div>
+</div>
+<div class="bg-surface-light dark:bg-surface-dark p-4 rounded-lg space-y-4 border border-border-light dark:border-border-dark/20">
+<label class="flex flex-col">
+<span class="text-text-light dark:text-text-dark text-sm font-medium leading-normal pb-2">Card Number</span>
+<div class="relative">
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-text-light dark:text-text-dark focus:outline-0 focus:ring-2 focus:ring-primary border border-border-light dark:border-border-dark/20 bg-background-light dark:bg-background-dark focus:border-primary h-12 placeholder:text-text-muted-light dark:placeholder:text-text-muted-dark px-3 pl-10 text-base font-normal" placeholder="0000 0000 0000 0000"/>
+<span class="material-symbols-outlined text-text-muted-light dark:text-text-muted-dark absolute left-3 top-1/2 -translate-y-1/2">badge</span>
+</div>
+</label>
+<div class="flex gap-4">
+<label class="flex flex-col flex-1">
+<span class="text-text-light dark:text-text-dark text-sm font-medium leading-normal pb-2">Expiry Date</span>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-text-light dark:text-text-dark focus:outline-0 focus:ring-2 focus:ring-primary border border-border-light dark:border-border-dark/20 bg-background-light dark:bg-background-dark focus:border-primary h-12 placeholder:text-text-muted-light dark:placeholder:text-text-muted-dark px-3 text-base font-normal" placeholder="MM/YY"/>
+</label>
+<label class="flex flex-col flex-1">
+<span class="text-text-light dark:text-text-dark text-sm font-medium leading-normal pb-2">CVC</span>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-text-light dark:text-text-dark focus:outline-0 focus:ring-2 focus:ring-primary border border-border-light dark:border-border-dark/20 bg-background-light dark:bg-background-dark focus:border-primary h-12 placeholder:text-text-muted-light dark:placeholder:text-text-muted-dark px-3 text-base font-normal" placeholder="123"/>
+</label>
+</div>
+<div class="flex items-center justify-center pt-2">
+<p class="text-xs text-text-muted-light dark:text-text-muted-dark">Powered by Stripe</p>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer / Totals & CTA -->
+<footer class="fixed bottom-0 left-0 right-0 max-w-md mx-auto bg-surface-light dark:bg-surface-dark border-t border-border-light dark:border-border-dark/20 p-4 shadow-[0_-4px_12px_rgba(0,0,0,0.1)]">
+<div class="space-y-2 mb-4">
+<div class="flex justify-between text-text-light dark:text-text-dark text-sm">
+<span class="text-text-muted-light dark:text-text-muted-dark">Subtotal</span>
+<span>Rs. 25,000</span>
+</div>
+<div class="flex justify-between text-text-light dark:text-text-dark text-sm">
+<span class="text-text-muted-light dark:text-text-muted-dark">Shipping</span>
+<span>Free</span>
+</div>
+<div class="flex justify-between text-text-light dark:text-text-dark text-lg font-bold">
+<span>Total</span>
+<span>Rs. 25,000</span>
+</div>
+</div>
+<button class="flex w-full items-center justify-center gap-2 rounded-lg bg-primary py-3.5 text-base font-bold text-white shadow-lg shadow-primary/30 hover:bg-primary/90 focus:outline-none focus:ring-4 focus:ring-primary/50">
+<span class="material-symbols-outlined text-xl">lock</span>
+                Pay Rs. 25,000
+            </button>
+<div class="text-center mt-3">
+<p class="text-xs text-text-muted-light dark:text-text-muted-dark">By placing this order, you agree to the <a class="text-primary/80" href="#">Terms of Service</a> &amp; <a class="text-primary/80" href="#">Privacy Policy</a>.</p>
+</div>
+</footer>
+</div>
+</body></html>
